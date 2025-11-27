@@ -1,16 +1,12 @@
-<p align="center">
-  <img src="banner.svg" width="100%" />
-</p>
-
 <h1 align="center"><i>About me</i>📕</h1>
 
 <div>
-  <i>👓 My name is Fill (ฟิว).</i><br/>
+  <i>👓 My name is Fill.</i><br/>
   <i>💻 I'm interested in Full-Stack Development, Databases, and Software Testing.</i><br/>
   <i>🌐 Currently exploring backend systems, REST APIs, and real-world software architecture.</i><br/>
   <i>🕐 I spend most of my free time coding, learning new technologies, and improving my projects.</i><br/>
   <i>🎓 I'm studying Computer Science at Kasetsart University Sriracha Campus.</i><br/>
-  <i>🚀 My goal is to build scalable systems with clean code and meaningful user experience.</i>
+  <i>🚀 My goal is to build scalable systems with clean code and meaningful user experiences.</i>
 </div>
 
 <br>
@@ -22,61 +18,69 @@
 
 <h2><i>- Frontend</i></h2>
 <div>
-  <img src="icons/HTML5.svg" height="50vh" width="50vh">&nbsp;
-  <img src="icons/CSS3.svg" height="50vh" width="50vh">&nbsp;
-  <img src="icons/JavaScript.svg" height="50vh" width="50vh">&nbsp;
-  <img src="icons/Vue.js.svg" height="50vh" width="50vh">&nbsp;
-  <img src="icons/React.svg" height="50vh" width="50vh">&nbsp;
-  <img src="icons/Vite.js.svg" height="50vh" width="50vh">&nbsp;
-  <img src="icons/Figma.svg" height="50vh" width="50vh">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" height="50"/>
 </div>
+
 <br>
 
 <h2><i>- Backend</i></h2>
 <div>
-  <img src="icons/Node.js.svg" height="50vh" width="50vh">&nbsp;
-  <img src="icons/Express.svg" height="50vh" width="50vh">&nbsp;
-  <img src="icons/Flask.svg" height="50vh" width="50vh">&nbsp;
-  <img src="icons/json-server.svg" height="50vh" width="50vh">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/json/json-original.svg" height="50"/>
 </div>
+
 <br>
 
 <h2><i>- Database</i></h2>
 <div>
-  <img src="icons/MySQL.svg" height="50vh" width="50vh">&nbsp;
-  <img src="icons/Microsoft SQL Server.svg" height="50vh" width="50vh">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="50"/>
 </div>
+
 <br>
 
 <h2><i>- Tools & Version Control</i></h2>
 <div>
-  <img src="icons/Git.svg" height="50vh" width="50vh">&nbsp;
-  <img src="icons/GitHub.svg" height="50vh" width="50vh">&nbsp;
-  <img src="icons/Postman.svg" height="50vh" width="50vh">&nbsp;
-  <img src="icons/Figma.svg" height="50vh" width="50vh">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="50"/>
 </div>
+
 <br>
 
 <h2><i>- IDEs & Editors</i></h2>
 <div>
-  <img src="icons/Visual Studio Code (VS Code).svg" height="50vh" width="50vh">&nbsp;
-  <img src="icons/IntelliJ IDEA.svg" height="50vh" width="50vh">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="50"/>
 </div>
+
 <br>
 
 <h2><i>- Other Programming Languages</i></h2>
 <div>
-  <img src="icons/Python.svg" height="50vh" width="50vh">&nbsp;
-  <img src="icons/Java.svg" height="50vh" width="50vh">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="50"/>
 </div>
+
 <br>
+<h2><i>- API Testing</i></h2>
+<div>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="50"/>
+</div>
 
 </span>
 
 <h1 align="center"><i>My Projects</i>🚀</h1>
 <br>
 
-<h3><i>📌 Student & Course Management App</i></h3>
+<h3><i>📌 Student & Course Management System</i></h3>
 <p>
 A Vue.js + json-server web application that manages student profiles and courses with CRUD operations and real-time data updates.
 </p>
@@ -96,17 +100,10 @@ A lightweight Flask application demonstrating product CRUD operations with clean
 
 <br>
 
-<h3><i>📌 PC Build Optimization & Performance Setup</i></h3>
-<p>
-A personal project — my research-based PC build configured for long-term use, balancing performance, stability, and upgrade flexibility.
-</p>
-
-**Tech Stack:** Hardware & OS tuning · Monitoring & benchmarking  
-🔗 *Documentation coming soon*
-
 <br>
 
 <h1 align="center"><i>My Stats</i>📊</h1><br/>
+
 <div align="center"><br/>
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KunFill29&show_icons=true&theme=tokyonight&border_color=00ffc6&card_width=400&border_radius=25&rank_icon=github&include_all_commits=true&line_height=30)&nbsp;
